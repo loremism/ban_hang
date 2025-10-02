@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+
+{% block body_block %}
+<div class="container my-5">
+    <h1>{{ title }}</h1>
+
+    {% if accAbout %}
+        {% for item in accAbout %}
+            <div class="mb-4">
+                <h2>{{ item.title }}</h2>
+                <p>{{ item.content }}</p>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No information available.</p>
+    {% endif %}
+</div>
+{% endblock %}
